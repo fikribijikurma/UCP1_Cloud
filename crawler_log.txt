@@ -1,0 +1,13 @@
+[14/04/2026 10:22:29,24] Starting Crawler... 
+--- Starting Crawl for tags: ['green-economy', 'sustainability', 'esg'] at 2026-04-14 10:22:30.401129 ---
+--- Cleaning up faulty entries in MongoDB ---
+Deleted 0 faulty entries.
+Fetching tag: green-economy (https://www.cnbcindonesia.com/tag/green-economy)
+Found 11 potential articles in tag 'green-economy'.
+Fetching tag: sustainability (https://www.cnbcindonesia.com/tag/sustainability)
+Found 11 potential articles in tag 'sustainability'.
+Fetching tag: esg (https://www.cnbcindonesia.com/tag/esg)
+Found 11 potential articles in tag 'esg'.
+No new articles found.
+[14/04/2026 10:22:33,26] Crawler Finished. 
+--------------------------------- 
